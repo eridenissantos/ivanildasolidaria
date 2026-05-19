@@ -1,0 +1,46 @@
+.patrocinadores {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.patrocinadores .card {
+    text-align: center;
+    padding: 15px;
+}
+
+.patrocinadores img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 10px;
+    border-radius: 20px;
+}
+
+.patrocinadores h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.patrocinadores a {
+    display: inline-block;
+    padding: 6px 10px;
+    background: #b41212;
+    color: #fff;
+    border-radius: 8px;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.status {
+    font-size: 11px;
+    margin-top: 5px;
+    display: block;
+    color: #aaa;
+}
+
+.loader{
+    background-color:#323010;
+    color: #fff;
+    padding: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+}

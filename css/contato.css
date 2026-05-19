@@ -1,0 +1,29 @@
+.form-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.form-contato input,
+.form-contato textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+.form-contato button {
+    padding: 12px;
+    background: #b41212;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.form-contato button:hover {
+    background: #8f0d0d;
+}
